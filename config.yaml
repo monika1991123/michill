@@ -1,0 +1,6 @@
+model:
+  default: gpt-5.4
+  provider: custom:business
+  base_url: http://43.155.248.117:8080/v1
+  api_key_env: OPENAI_API_KEY
+  timeout_seconds: 30

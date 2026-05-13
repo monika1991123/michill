@@ -1,0 +1,56 @@
+{
+  "cash": 749.9999999999999,
+  "equity": 993.2155067447952,
+  "open_positions": {
+    "NEIRO": {
+      "ticker": "NEIRO",
+      "entry_price": 0.00010553,
+      "qty": 1184497.2993461576,
+      "notional": 125.00000000000001,
+      "stop_price": 9.70876e-05,
+      "signal_score": 0.894111,
+      "opened_at": null,
+      "tp1_hit": false,
+      "last_price": 0.00010201,
+      "unrealized_pnl": -4.169430493698483,
+      "unrealized_pnl_pct": -3.3355443949587893,
+      "distance_to_stop_pct": 5.070060440262192,
+      "distance_to_tp1_pct": 15.86471914518186,
+      "distance_to_tp2_pct": 29.31330261739045
+    },
+    "TRUMP": {
+      "ticker": "TRUMP",
+      "entry_price": 2.39,
+      "qty": 52.30125523012558,
+      "notional": 125.00000000000013,
+      "stop_price": 2.1988000000000003,
+      "signal_score": 0.647849,
+      "opened_at": null,
+      "tp1_hit": false,
+      "last_price": 2.34,
+      "unrealized_pnl": -2.6150627615062927,
+      "unrealized_pnl_pct": -2.092050209205032,
+      "distance_to_stop_pct": 6.421684555211904,
+      "distance_to_tp1_pct": 14.393162393162417,
+      "distance_to_tp2_pct": 27.670940170940185
+    }
+  },
+  "closed_positions": [],
+  "events": [
+    {
+      "type": "entry",
+      "ticker": "NEIRO",
+      "entry_price": 0.00010553,
+      "qty": 1184497.2993461576,
+      "notional": 125.00000000000001
+    },
+    {
+      "type": "entry",
+      "ticker": "TRUMP",
+      "entry_price": 2.39,
+      "qty": 52.30125523012558,
+      "notional": 125.00000000000013
+    }
+  ],
+  "cooldowns": {}
+}

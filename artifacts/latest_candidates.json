@@ -1,0 +1,1159 @@
+{
+  "generatedAt": "2026-05-05T08:51:26.635Z",
+  "source": "michill.ai/api/summary",
+  "candidateCount": 2,
+  "topCandidates": [
+    {
+      "ticker": "NEIRO",
+      "state": "candidate",
+      "firstSeenAt": null,
+      "lastSeenAt": null,
+      "maxGainPct": null,
+      "priceChangePercent": 9.49,
+      "fundingRate": 5.9e-07,
+      "oiWindows": {
+        "m5": 1.747503004266689,
+        "h1": 12.899945548099401,
+        "h6": 18.404811507033052,
+        "h24": 16.603246653672933,
+        "d30": 75.21161811130148
+      },
+      "mentions": 17,
+      "uniqueAuthors": 16,
+      "totalViews": 12891,
+      "heatScore": 2867,
+      "currentStage": "等待回踩",
+      "currentStageCode": "WAIT_PULLBACK",
+      "direction": "偏多",
+      "directionCode": "LONG",
+      "opportunityStructure": "合约启动",
+      "opportunityStructureCode": "CONTRACT_START",
+      "primaryOpportunityLane": "合约启动",
+      "primaryOpportunityLaneCode": "CONTRACT_START",
+      "primaryOpportunityScore": 100,
+      "opportunityLanes": {
+        "primary": {
+          "code": "CONTRACT_START",
+          "label": "合约启动",
+          "score": 100,
+          "evidence": [
+            "合约异动",
+            "早期雷达 strong 88",
+            "合约点火加强 66",
+            "OI1h 12.9%",
+            "OI24h 16.6%",
+            "24h 9.5%",
+            "量能接力"
+          ]
+        },
+        "lanes": [
+          {
+            "code": "CONTRACT_START",
+            "label": "合约启动",
+            "score": 100,
+            "evidence": [
+              "合约异动",
+              "早期雷达 strong 88",
+              "合约点火加强 66",
+              "OI1h 12.9%",
+              "OI24h 16.6%",
+              "24h 9.5%",
+              "量能接力"
+            ]
+          },
+          {
+            "code": "DEX_LEAD",
+            "label": "链上预热",
+            "score": 69,
+            "evidence": [
+              "DEX疑似同名币撞车",
+              "OI6h 18.4%"
+            ]
+          },
+          {
+            "code": "ACCUMULATION",
+            "label": "低位蓄势",
+            "score": 0,
+            "evidence": [
+              "已启动，不再当作底部埋伏",
+              "量能接力 45",
+              "OI30d 75.2%"
+            ]
+          }
+        ]
+      },
+      "market": {
+        "listed": true,
+        "markPrice": 0.00010343,
+        "priceChangePercent": 9.49,
+        "priceChange6h": 8.076681332495292,
+        "quoteVolume": 19060729.46881135,
+        "fundingRate": 5.9e-07,
+        "confirmScore": 88,
+        "oiWindows": {
+          "m5": 1.747503004266689,
+          "h1": 12.899945548099401,
+          "h6": 18.404811507033052,
+          "h24": 16.603246653672933,
+          "d30": 75.21161811130148
+        },
+        "contractLaunchSignal": {
+          "active": true,
+          "phase": "strong",
+          "label": "合约点火加强",
+          "score": 66,
+          "reason": "Binance 合约侧出现价格、OI、成交额同步启动，且费率尚未拥挤。",
+          "evidence": [
+            "24h 9.5%",
+            "6h 8.1%",
+            "OI1h 12.9%",
+            "OI6h 18.4%",
+            "OI24h 16.6%",
+            "6h量 184.5%",
+            "费率 0.00000"
+          ]
+        },
+        "coinankLiquidation": {
+          "liquidation1h": 14458.04034186
+        },
+        "okx": {
+          "firstSampleAt": "2026-05-03T21:00:44.826Z",
+          "lastSampleAt": "2026-05-05T08:48:54.000Z"
+        }
+      },
+      "marketRadarSignal": {
+        "phase": "strong",
+        "score": 88,
+        "firstSeenAt": "2026-05-05T07:45:16.962Z",
+        "firstPrice": 9.924e-05,
+        "lastSeenAt": "2026-05-05T08:45:17.590Z",
+        "lastPrice": 0.0001045,
+        "currentGain": 5.3003,
+        "maxGain": 5.3003,
+        "priceChange24h": 10.742,
+        "priceChange6h": 9.4699,
+        "quoteVolume24h": 18567070.02,
+        "quoteVolume6h": 6769479.23,
+        "volumeChange6h": 162.9208,
+        "oiWindows": {
+          "m5": 1.5825,
+          "h1": 12.795,
+          "h6": 16.0587,
+          "h24": 14.2373
+        },
+        "fundingRate": 1.529e-05
+      },
+      "repeatCandidateSignal": null,
+      "volumeSignal": {
+        "type": "CONTRACT_VOLUME_RELAY",
+        "label": "量能接力",
+        "score": 45,
+        "reason": "近 6h 合约成交额相对前 6h 放大，说明合约侧开始接力。",
+        "quoteVolume24h": 19060729.46881135,
+        "quoteVolume6h": 7324243.5197261805,
+        "volumeChange6h": 184.46739064152578,
+        "volumeVs30d": 0.6218262118509085,
+        "avg30dQuoteVolume": 30652824.06168724,
+        "dexVolume24h": 0,
+        "accumulationBreakout": null,
+        "evidence": [
+          "24h成交额 $19,060,729",
+          "6h成交额 $7,324,244",
+          "6h量 184.5%",
+          "量/30d 0.62x"
+        ]
+      },
+      "oiSignal": {
+        "type": "CONTRACT_IGNITION",
+        "label": "趋势接力",
+        "score": 100,
+        "reason": "价格或 OI 已经启动，不再当作底部埋伏；重点看回踩时 OI 是否不塌、成交是否继续接力。",
+        "quietPrice": false,
+        "fundingOk": true,
+        "evidence": [
+          "OI5m 1.7%",
+          "OI1h 12.9%",
+          "OI6h 18.4%",
+          "OI24h 16.6%",
+          "OI30d 75.2%",
+          "24h 9.5%",
+          "量能接力",
+          "6h量 184.5%",
+          "费率中性 0.00000"
+        ]
+      },
+      "fundingSignal": {
+        "type": "NEUTRAL",
+        "label": "费率中性",
+        "score": 80,
+        "tone": "good",
+        "rate": 5.9e-07,
+        "rateText": "0.00000",
+        "reason": "费率接近中性，说明市场还不拥挤，是早期结构里更舒服的区间。",
+        "trialOk": true,
+        "chaseOk": true,
+        "evidence": [
+          "费率 0.00000",
+          "24h 9.5%",
+          "OI1h 12.9%",
+          "OI6h 18.4%",
+          "OI24h 16.6%"
+        ]
+      },
+      "dexIdentity": {
+        "ticker": "NEIRO",
+        "status": "unmapped",
+        "label": "未映射",
+        "confidence": "unknown",
+        "reason": "no-token-identity",
+        "currentHits": 0,
+        "historyHits": 3,
+        "historySnapshots": 3,
+        "chainId": "solana",
+        "dexId": "",
+        "tokenAddress": "92LhUjKzdjEMveqRmK5akbFaiJvfG1ettYfwT5eMpump",
+        "pairAddress": "AhJ65Ro8dgfEp2Ycqfyg6nZaycxUbxsghBUG2MubS6Tg",
+        "url": "",
+        "liquidityUsd": 10743.89,
+        "volume24h": 183876.6,
+        "suggestionStatus": null,
+        "suggestionBestMatch": null
+      },
+      "dexRepeatSignal": {
+        "collisionRisk": true,
+        "repeated": false,
+        "strong": false,
+        "hits": 0,
+        "snapshotCount": 0,
+        "currentHits": 0,
+        "score": 0,
+        "volume24h": 0,
+        "rank": 0
+      },
+      "dexHistorySignal": {
+        "ticker": "NEIRO",
+        "hits": 3,
+        "snapshotCount": 3,
+        "firstSeenAt": "2026-04-19T20:38:00.421Z",
+        "lastSeenAt": "2026-04-19T21:28:00.407Z",
+        "firstPriceUsd": 1.344e-05,
+        "lastPriceUsd": 1.88e-05,
+        "maxVolume24h": 183876.6,
+        "maxLiquidityUsd": 10743.89,
+        "maxPriceChange24h": 0,
+        "chainId": "solana",
+        "tokenAddress": "92LhUjKzdjEMveqRmK5akbFaiJvfG1ettYfwT5eMpump",
+        "pairAddress": "AhJ65Ro8dgfEp2Ycqfyg6nZaycxUbxsghBUG2MubS6Tg",
+        "identityStatus": "unmapped",
+        "identityConfidence": "unknown",
+        "identityReason": "no-token-identity",
+        "score": 722
+      },
+      "accumulationSignal": null,
+      "breakoutReview": null,
+      "delistRisk": null,
+      "teacherSignal": null,
+      "sourceBreakdown": {
+        "binanceSquarePosts": 0,
+        "squareSearchPosts": 0,
+        "dexScreenerHits": 0,
+        "dexHistoryRepeat": 1,
+        "dexHistoryScore": 722,
+        "accumulationPool": 0,
+        "accumulationScore": 0,
+        "xSearchPosts": 17,
+        "xSearchAuthors": 16,
+        "coinankLiquidationSeed": 1,
+        "marketRadarSeed": 1,
+        "binanceMoverSeed": 1
+      },
+      "squareStats": {
+        "postMentions": 0,
+        "authorMentions": 0,
+        "totalViews": 0,
+        "totalEngagement": 0,
+        "bullishPosts": 0,
+        "bearishPosts": 0,
+        "neutralPosts": 0,
+        "bullishWeight": 0,
+        "bearishWeight": 0,
+        "neutralWeight": 0,
+        "heatScore": 0,
+        "bullishRatio": 0,
+        "bearishRatio": 0,
+        "neutralRatio": 100,
+        "sentimentLabel": "中性"
+      },
+      "historyProfile": {
+        "firstSeenAt": "2026-04-19T20:38:00.421Z",
+        "dex": {
+          "hits": 3,
+          "snapshotCount": 3,
+          "maxVolume24h": 183876.6,
+          "firstPriceUsd": 1.344e-05
+        },
+        "square": {
+          "mentions": 57
+        },
+        "analysis": {
+          "label": "社媒+Dex反复出现",
+          "meaning": "广场和 Dex 都反复出现，说明不是一次性噪音，已经有外部注意力扩散。",
+          "watch": "重点看 OI 是否跟随上升，以及资金费率是否仍不拥挤。",
+          "risk": "如果价格已大幅拉伸但 OI 不增，可能已经进入后手区。"
+        }
+      },
+      "marketHistory30d": {
+        "generatedAt": null,
+        "pattern": "neutral-history",
+        "analysis": {
+          "label": "历史中性",
+          "meaning": "30 天价格、OI、费率没有形成明确结构。",
+          "watch": "等待新的 OI/价格/社媒共振。",
+          "risk": "边际信息不足，信号权重较低。"
+        },
+        "oi": {
+          "change24h": 6.749312185441794,
+          "change7d": 7.203534148629808,
+          "change30d": 75.21161811130148
+        },
+        "price": {
+          "change7d": 17.687535250987025,
+          "change30d": 87.30700179533214,
+          "maxDrawdown30d": -28.83161512027491
+        }
+      },
+      "strategy": {
+        "action": {
+          "code": "NO_TRADE",
+          "label": "禁止交易",
+          "side": "none",
+          "readiness": 0,
+          "automation": "disabled"
+        },
+        "scores": {
+          "longScore": 100,
+          "shortScore": 12
+        },
+        "gates": [
+          {
+            "id": "social-overheated",
+            "level": "block",
+            "message": "社媒/历史提及已经满格过热，只做复盘或等待二次确认。"
+          }
+        ],
+        "playbook": {
+          "setup": "方向向策略：热度、合约确认、OI多周期、资金费率、爆仓结构共振。",
+          "entryTrigger": "价格转弱 + 5m OI不降反升 + 24h OI偏热，配合多头爆仓放大。",
+          "invalidation": "价格重回强结构、资金费率降温并出现明显空头爆仓。",
+          "riskPlan": {
+            "accountRiskPct": 0.15,
+            "maxLeverage": 1,
+            "maxPositionPct": 3,
+            "stopRule": "使用结构位或ATR止损，不允许裸单。"
+          },
+          "checklist": [
+            "只交易已上线合约，并且数据源至少包含 Binance 行情。",
+            "当前版本只输出信号和复盘，不执行真实下单。",
+            "同一币种连续两轮出现同方向信号，才可进入自动执行候选。",
+            "按四层OI判断：5m触发、1h确认、24h风控、30d基线。"
+          ]
+        },
+        "dualSignalTrial": {
+          "trialOk": false,
+          "pairOk": true,
+          "riskOk": false,
+          "readiness": 82,
+          "scoreBonus": 0,
+          "signals": [
+            {
+              "code": "OI_1H_UP",
+              "label": "OI1h抬升",
+              "family": "oi",
+              "value": 12.899945548099401
+            },
+            {
+              "code": "OI_6H_UP",
+              "label": "OI6h抬升",
+              "family": "oi",
+              "value": 18.404811507033052
+            },
+            {
+              "code": "OI_24H_UP",
+              "label": "OI24h抬升",
+              "family": "oi",
+              "value": 16.603246653672933
+            },
+            {
+              "code": "VOLUME_EXPAND",
+              "label": "成交放大",
+              "family": "volume",
+              "value": 45
+            },
+            {
+              "code": "DEX_REPEAT",
+              "label": "DEX反复",
+              "family": "dex",
+              "value": 3
+            },
+            {
+              "code": "SOCIAL_SPREAD",
+              "label": "社媒扩散",
+              "family": "social",
+              "value": 34
+            }
+          ],
+          "labels": [
+            "OI1h抬升",
+            "OI6h抬升",
+            "OI24h抬升",
+            "成交放大",
+            "DEX反复",
+            "社媒扩散"
+          ],
+          "families": [
+            "oi",
+            "volume",
+            "dex",
+            "social"
+          ]
+        },
+        "strategyRules": {
+          "categorySplitTradFi": {
+            "active": false,
+            "paperAllowed": false
+          },
+          "oiVolumeForce": {
+            "active": true,
+            "paperAllowed": false,
+            "tier": {
+              "code": "L1",
+              "label": "early-volume-relay",
+              "min": 100
+            },
+            "quoteVolume24h": 19060729.46881135,
+            "quoteVolume6h": 7324243.5197261805,
+            "volumeChange6h": 184.46739064152578,
+            "lowLiquidityReview": false
+          },
+          "contractIgnitionEarly": {
+            "active": true,
+            "paperAllowed": true,
+            "tier": {
+              "code": "L1",
+              "label": "early-volume-relay",
+              "min": 100
+            },
+            "quoteVolume24h": 19060729.46881135,
+            "quoteVolume6h": 7324243.5197261805,
+            "volumeChange6h": 184.46739064152578
+          },
+          "contractIgnitionDiscovery": {
+            "active": true,
+            "paperAllowed": true,
+            "paperNeedsConfirmation": true,
+            "quoteVolume24h": 19060729.46881135,
+            "quoteVolume6h": 7324243.5197261805,
+            "oi6h": 18.404811507033052,
+            "oi24h": 16.603246653672933
+          },
+          "lowFloatIgnitionRadar": {
+            "active": false,
+            "paperAllowed": false,
+            "paperNeedsConfirmation": true,
+            "quoteVolume24h": 19060729.46881135,
+            "quoteVolume6h": 7324243.5197261805,
+            "volumeChange6h": 184.46739064152578
+          },
+          "relativeVolumeEarly": {
+            "active": false,
+            "paperAllowed": false,
+            "paperNeedsConfirmation": true,
+            "quoteVolume24h": 19060729.46881135,
+            "quoteVolume6h": 7324243.5197261805,
+            "volumeVs30d": 0.6218262118509085,
+            "oi30d": 75.21161811130148
+          },
+          "accumulationBaseRadar": {
+            "active": false,
+            "paperAllowed": false,
+            "paperNeedsConfirmation": true,
+            "quoteVolume24h": 19060729.46881135,
+            "quoteVolume6h": 7324243.5197261805,
+            "volumeVs30d": 0.6218262118509085,
+            "oi30d": 75.21161811130148
+          },
+          "narrativeDiscovery": {
+            "active": false,
+            "paperAllowed": false,
+            "socialMentions": 91
+          },
+          "socialDexHlConfirm": {
+            "active": true,
+            "paperAllowed": false,
+            "confirmOnly": true,
+            "socialMentions": 91
+          },
+          "overheatWaitPullback": {
+            "active": false,
+            "paperAllowed": false
+          },
+          "crowdedAvoid": {
+            "active": false,
+            "paperAllowed": false
+          },
+          "seenWaitPullbackWinner": {
+            "active": false,
+            "paperAllowed": false,
+            "publicOnly": true
+          }
+        }
+      },
+      "strategyLayer": {
+        "label": "风控层",
+        "code": "RISK",
+        "nextAction": "移到风控/复盘，不追；只有回调后 OI 不塌才重新评估。",
+        "summary": "发现层有核心痕迹，交易层未确认，当前位置可继续观察。",
+        "gates": [
+          {
+            "id": "tradeable-universe",
+            "label": "交易宇宙",
+            "pass": true,
+            "statusLabel": "通过",
+            "tone": "good",
+            "reason": "已确认 Binance 妖币合约，允许进入后续判断。"
+          },
+          {
+            "id": "early-discovery",
+            "label": "早期痕迹",
+            "pass": true,
+            "statusLabel": "通过",
+            "tone": "good",
+            "reason": "至少命中 DEX、蓄势或合约启动中的一条核心发现线。"
+          },
+          {
+            "id": "current-window",
+            "label": "当前位置",
+            "pass": true,
+            "statusLabel": "通过",
+            "tone": "good",
+            "reason": "价格、OI 和费率还没有进入明显过热/退潮。"
+          },
+          {
+            "id": "timing-confirm",
+            "label": "交易确认",
+            "pass": false,
+            "statusLabel": "未过",
+            "tone": "warn",
+            "reason": "DEX/社媒热度必须有成交或 OI 接力，且不能满格过热。"
+          }
+        ]
+      },
+      "reviewCandidate": null,
+      "why": "Recent: mentions 17, authors 16, engagement 135.98499999999996.Confirm 88, 24h 9.49%, funding 0.00000, OI5m 1.75%.OKX OI5m 22.42%.CoinAnk liq1h 14,458, long 0 / short 14,458.Source: binance+okx-oi+coinank-liq.",
+      "reason": null,
+      "price": 0.0,
+      "botScore": 0.901772
+    },
+    {
+      "ticker": "TRUMP",
+      "state": "candidate",
+      "firstSeenAt": null,
+      "lastSeenAt": null,
+      "maxGainPct": null,
+      "priceChangePercent": 3.09,
+      "fundingRate": 2.85e-06,
+      "oiWindows": {
+        "m5": 0.09231422803149385,
+        "h1": 12.996739915629693,
+        "h6": 14.875356053997669,
+        "h24": 14.603134481825977,
+        "d30": 8.88332599080723
+      },
+      "mentions": 0,
+      "uniqueAuthors": 0,
+      "totalViews": 47831,
+      "heatScore": 1972,
+      "currentStage": "等待回踩",
+      "currentStageCode": "WAIT_PULLBACK",
+      "direction": "偏多",
+      "directionCode": "LONG",
+      "opportunityStructure": "合约启动",
+      "opportunityStructureCode": "CONTRACT_START",
+      "primaryOpportunityLane": "合约启动",
+      "primaryOpportunityLaneCode": "CONTRACT_START",
+      "primaryOpportunityScore": 100,
+      "opportunityLanes": {
+        "primary": {
+          "code": "CONTRACT_START",
+          "label": "合约启动",
+          "score": 100,
+          "evidence": [
+            "合约异动",
+            "早期雷达 strong 67",
+            "合约点火加强 63",
+            "OI1h 13.0%",
+            "OI24h 14.6%",
+            "24h 3.1%",
+            "量能接力"
+          ]
+        },
+        "lanes": [
+          {
+            "code": "CONTRACT_START",
+            "label": "合约启动",
+            "score": 100,
+            "evidence": [
+              "合约异动",
+              "早期雷达 strong 67",
+              "合约点火加强 63",
+              "OI1h 13.0%",
+              "OI24h 14.6%",
+              "24h 3.1%",
+              "量能接力"
+            ]
+          },
+          {
+            "code": "DEX_LEAD",
+            "label": "链上预热",
+            "score": 69,
+            "evidence": [
+              "DEX疑似同名币撞车",
+              "OI6h 14.9%"
+            ]
+          },
+          {
+            "code": "ACCUMULATION",
+            "label": "低位蓄势",
+            "score": 26,
+            "evidence": [
+              "量能接力 54",
+              "OI30d 8.9%"
+            ]
+          }
+        ]
+      },
+      "market": {
+        "listed": true,
+        "markPrice": 2.40120999,
+        "priceChangePercent": 3.09,
+        "priceChange6h": 3.4022394487510654,
+        "quoteVolume": 79227431.74326,
+        "fundingRate": 2.85e-06,
+        "confirmScore": 118,
+        "oiWindows": {
+          "m5": 0.09231422803149385,
+          "h1": 12.996739915629693,
+          "h6": 14.875356053997669,
+          "h24": 14.603134481825977,
+          "d30": 8.88332599080723
+        },
+        "contractLaunchSignal": {
+          "active": true,
+          "phase": "strong",
+          "label": "合约点火加强",
+          "score": 63,
+          "reason": "Binance 合约侧出现价格、OI、成交额同步启动，且费率尚未拥挤。",
+          "evidence": [
+            "24h 3.1%",
+            "6h 3.4%",
+            "OI1h 13.0%",
+            "OI6h 14.9%",
+            "OI24h 14.6%",
+            "6h量 255.2%",
+            "费率 0.00000"
+          ]
+        },
+        "coinankLiquidation": {
+          "liquidation1h": 403441.40884237
+        },
+        "okx": {
+          "firstSampleAt": "2026-05-03T21:00:44.826Z",
+          "lastSampleAt": "2026-05-05T08:48:54.000Z"
+        }
+      },
+      "marketRadarSignal": {
+        "phase": "strong",
+        "score": 67,
+        "firstSeenAt": "2026-05-05T08:15:16.368Z",
+        "firstPrice": 2.406,
+        "lastSeenAt": "2026-05-05T08:45:17.590Z",
+        "lastPrice": 2.396,
+        "currentGain": -0.4156,
+        "maxGain": 0.2494,
+        "priceChange24h": 2.877,
+        "priceChange6h": 3.1869,
+        "quoteVolume24h": 78574647.16,
+        "quoteVolume6h": 38587733.66,
+        "volumeChange6h": 246.8219,
+        "oiWindows": {
+          "m5": -0.2388,
+          "h1": 12.2508,
+          "h6": 14.7198,
+          "h24": 14.2115
+        },
+        "fundingRate": 1.45e-06
+      },
+      "repeatCandidateSignal": {
+        "type": "HIGH_REPEAT",
+        "label": "高频反复",
+        "score": 95,
+        "seenCount": 197,
+        "firstSeenAt": "2026-04-26T15:27:09.596Z",
+        "lastSeenAt": "2026-04-28T06:18:13.980Z",
+        "maxGainPct": 0.43523604826545287,
+        "lastGainPct": -5.216717571644045,
+        "baselinePrice": 2.652,
+        "baselineSource": "系统首次入池价（DEX价低可信，仅作线索）",
+        "currentStageCode": "WAIT_PULLBACK",
+        "riskNow": false,
+        "backtestNote": "历史可信样本中，入池>=15次后涨超10%约40%，涨超30%约24%。",
+        "reason": "这个币已经多次进入候选/复盘视野，说明它不是一次性噪音，值得用 OI、成交量、费率和价格位置做二次确认。",
+        "evidence": [
+          "累计入池 197 次",
+          "发现后最高 0.4%",
+          "当前相对发现 -5.2%",
+          "历史主线 链上预热"
+        ]
+      },
+      "volumeSignal": {
+        "type": "CONTRACT_VOLUME_RELAY",
+        "label": "量能接力",
+        "score": 54,
+        "reason": "近 6h 合约成交额相对前 6h 放大，说明合约侧开始接力。",
+        "quoteVolume24h": 79227431.74326,
+        "quoteVolume6h": 39518239.72899,
+        "volumeChange6h": 255.185194259133,
+        "volumeVs30d": 0.8244952561868457,
+        "avg30dQuoteVolume": 96092040.73492645,
+        "dexVolume24h": 0,
+        "accumulationBreakout": null,
+        "evidence": [
+          "24h成交额 $79,227,432",
+          "6h成交额 $39,518,240",
+          "6h量 255.2%",
+          "量/30d 0.82x"
+        ]
+      },
+      "oiSignal": {
+        "type": "QUIET_ACCUMULATION",
+        "label": "横盘吸筹",
+        "score": 100,
+        "reason": "价格还没有明显释放，但 OI 已经开始堆积，更接近早期埋伏窗口。",
+        "quietPrice": true,
+        "fundingOk": true,
+        "evidence": [
+          "OI5m 0.1%",
+          "OI1h 13.0%",
+          "OI6h 14.9%",
+          "OI24h 14.6%",
+          "OI30d 8.9%",
+          "24h 3.1%",
+          "量能接力",
+          "6h量 255.2%",
+          "费率中性 0.00000"
+        ]
+      },
+      "fundingSignal": {
+        "type": "NEUTRAL",
+        "label": "费率中性",
+        "score": 80,
+        "tone": "good",
+        "rate": 2.85e-06,
+        "rateText": "0.00000",
+        "reason": "费率接近中性，说明市场还不拥挤，是早期结构里更舒服的区间。",
+        "trialOk": true,
+        "chaseOk": true,
+        "evidence": [
+          "费率 0.00000",
+          "24h 3.1%",
+          "OI1h 13.0%",
+          "OI6h 14.9%",
+          "OI24h 14.6%"
+        ]
+      },
+      "dexIdentity": {
+        "ticker": "TRUMP",
+        "status": "unmapped",
+        "label": "未映射",
+        "confidence": "unknown",
+        "reason": "no-token-identity",
+        "currentHits": 0,
+        "historyHits": 218,
+        "historySnapshots": 126,
+        "chainId": "solana",
+        "dexId": "",
+        "tokenAddress": "59Z5be7b2RUyaQPkLXqVNfxWTuA2WkaZpKZGVRBipump",
+        "pairAddress": "32JyCPvVEq8kr9YGpT7upcWzVaewpJNdPBgAhdi3T5nH",
+        "url": "",
+        "liquidityUsd": 85873.46,
+        "volume24h": 1333700.6400000001,
+        "suggestionStatus": null,
+        "suggestionBestMatch": null
+      },
+      "dexRepeatSignal": {
+        "collisionRisk": true,
+        "repeated": false,
+        "strong": false,
+        "hits": 0,
+        "snapshotCount": 0,
+        "currentHits": 0,
+        "score": 0,
+        "volume24h": 0,
+        "rank": 0
+      },
+      "dexHistorySignal": {
+        "ticker": "TRUMP",
+        "hits": 218,
+        "snapshotCount": 126,
+        "firstSeenAt": "2026-04-19T14:07:59.333Z",
+        "lastSeenAt": "2026-05-04T04:30:14.909Z",
+        "firstPriceUsd": 4.357e-05,
+        "lastPriceUsd": 0.0005123,
+        "maxVolume24h": 1333700.6400000001,
+        "maxLiquidityUsd": 85873.46,
+        "maxPriceChange24h": 25793,
+        "chainId": "solana",
+        "tokenAddress": "59Z5be7b2RUyaQPkLXqVNfxWTuA2WkaZpKZGVRBipump",
+        "pairAddress": "32JyCPvVEq8kr9YGpT7upcWzVaewpJNdPBgAhdi3T5nH",
+        "identityStatus": "unmapped",
+        "identityConfidence": "unknown",
+        "identityReason": "no-token-identity",
+        "score": 900
+      },
+      "accumulationSignal": null,
+      "breakoutReview": null,
+      "delistRisk": null,
+      "teacherSignal": null,
+      "sourceBreakdown": {
+        "binanceSquarePosts": 0,
+        "squareSearchPosts": 0,
+        "dexScreenerHits": 0,
+        "dexHistoryRepeat": 1,
+        "dexHistoryScore": 900,
+        "accumulationPool": 0,
+        "accumulationScore": 0,
+        "xSearchPosts": 0,
+        "xSearchAuthors": 0,
+        "coinankLiquidationSeed": 1,
+        "marketRadarSeed": 1,
+        "binanceMoverSeed": 1
+      },
+      "squareStats": {
+        "postMentions": 0,
+        "authorMentions": 0,
+        "totalViews": 0,
+        "totalEngagement": 0,
+        "bullishPosts": 0,
+        "bearishPosts": 0,
+        "neutralPosts": 0,
+        "bullishWeight": 0,
+        "bearishWeight": 0,
+        "neutralWeight": 0,
+        "heatScore": 0,
+        "bullishRatio": 0,
+        "bearishRatio": 0,
+        "neutralRatio": 100,
+        "sentimentLabel": "中性"
+      },
+      "historyProfile": {
+        "firstSeenAt": "2026-04-19T12:43:02.877Z",
+        "dex": {
+          "hits": 218,
+          "snapshotCount": 126,
+          "maxVolume24h": 1333700.6400000001,
+          "firstPriceUsd": 4.357e-05
+        },
+        "square": {
+          "mentions": 1427
+        },
+        "analysis": {
+          "label": "社媒+Dex反复出现",
+          "meaning": "广场和 Dex 都反复出现，说明不是一次性噪音，已经有外部注意力扩散。",
+          "watch": "重点看 OI 是否跟随上升，以及资金费率是否仍不拥挤。",
+          "risk": "如果价格已大幅拉伸但 OI 不增，可能已经进入后手区。"
+        }
+      },
+      "marketHistory30d": {
+        "generatedAt": null,
+        "pattern": "neutral-history",
+        "analysis": {
+          "label": "历史中性",
+          "meaning": "30 天价格、OI、费率没有形成明确结构。",
+          "watch": "等待新的 OI/价格/社媒共振。",
+          "risk": "边际信息不足，信号权重较低。"
+        },
+        "oi": {
+          "change24h": -2.125114003500202,
+          "change7d": -26.123336179157025,
+          "change30d": 8.88332599080723
+        },
+        "price": {
+          "change7d": -6.398390342052307,
+          "change30d": -19.123783031988868,
+          "maxDrawdown30d": -24.78827361563517
+        }
+      },
+      "strategy": {
+        "action": {
+          "code": "NO_TRADE",
+          "label": "禁止交易",
+          "side": "none",
+          "readiness": 0,
+          "automation": "disabled"
+        },
+        "scores": {
+          "longScore": 100,
+          "shortScore": 12
+        },
+        "gates": [
+          {
+            "id": "social-overheated",
+            "level": "block",
+            "message": "社媒/历史提及已经满格过热，只做复盘或等待二次确认。"
+          }
+        ],
+        "playbook": {
+          "setup": "方向向策略：热度、合约确认、OI多周期、资金费率、爆仓结构共振。",
+          "entryTrigger": "价格转弱 + 5m OI不降反升 + 24h OI偏热，配合多头爆仓放大。",
+          "invalidation": "价格重回强结构、资金费率降温并出现明显空头爆仓。",
+          "riskPlan": {
+            "accountRiskPct": 0.15,
+            "maxLeverage": 1,
+            "maxPositionPct": 3,
+            "stopRule": "使用结构位或ATR止损，不允许裸单。"
+          },
+          "checklist": [
+            "只交易已上线合约，并且数据源至少包含 Binance 行情。",
+            "当前版本只输出信号和复盘，不执行真实下单。",
+            "同一币种连续两轮出现同方向信号，才可进入自动执行候选。",
+            "按四层OI判断：5m触发、1h确认、24h风控、30d基线。"
+          ]
+        },
+        "dualSignalTrial": {
+          "trialOk": false,
+          "pairOk": true,
+          "riskOk": false,
+          "readiness": 82,
+          "scoreBonus": 0,
+          "signals": [
+            {
+              "code": "OI_1H_UP",
+              "label": "OI1h抬升",
+              "family": "oi",
+              "value": 12.996739915629693
+            },
+            {
+              "code": "OI_6H_UP",
+              "label": "OI6h抬升",
+              "family": "oi",
+              "value": 14.875356053997669
+            },
+            {
+              "code": "OI_24H_UP",
+              "label": "OI24h抬升",
+              "family": "oi",
+              "value": 14.603134481825977
+            },
+            {
+              "code": "OI_30D_BUILD",
+              "label": "OI30d蓄压",
+              "family": "oi",
+              "value": 8.88332599080723
+            },
+            {
+              "code": "VOLUME_EXPAND",
+              "label": "成交放大",
+              "family": "volume",
+              "value": 54
+            },
+            {
+              "code": "DEX_REPEAT",
+              "label": "DEX反复",
+              "family": "dex",
+              "value": 218
+            }
+          ],
+          "labels": [
+            "OI1h抬升",
+            "OI6h抬升",
+            "OI24h抬升",
+            "OI30d蓄压",
+            "成交放大",
+            "DEX反复"
+          ],
+          "families": [
+            "oi",
+            "volume",
+            "dex"
+          ]
+        },
+        "strategyRules": {
+          "categorySplitTradFi": {
+            "active": false,
+            "paperAllowed": false
+          },
+          "oiVolumeForce": {
+            "active": false,
+            "paperAllowed": false,
+            "tier": {
+              "code": "L2",
+              "label": "valid-volume-relay",
+              "min": 200
+            },
+            "quoteVolume24h": 79227431.74326,
+            "quoteVolume6h": 39518239.72899,
+            "volumeChange6h": 255.185194259133,
+            "lowLiquidityReview": false
+          },
+          "contractIgnitionEarly": {
+            "active": true,
+            "paperAllowed": true,
+            "tier": {
+              "code": "L2",
+              "label": "valid-volume-relay",
+              "min": 200
+            },
+            "quoteVolume24h": 79227431.74326,
+            "quoteVolume6h": 39518239.72899,
+            "volumeChange6h": 255.185194259133
+          },
+          "contractIgnitionDiscovery": {
+            "active": false,
+            "paperAllowed": false,
+            "paperNeedsConfirmation": true,
+            "quoteVolume24h": 79227431.74326,
+            "quoteVolume6h": 39518239.72899,
+            "oi6h": 14.875356053997669,
+            "oi24h": 14.603134481825977
+          },
+          "lowFloatIgnitionRadar": {
+            "active": false,
+            "paperAllowed": false,
+            "paperNeedsConfirmation": true,
+            "quoteVolume24h": 79227431.74326,
+            "quoteVolume6h": 39518239.72899,
+            "volumeChange6h": 255.185194259133
+          },
+          "relativeVolumeEarly": {
+            "active": false,
+            "paperAllowed": false,
+            "paperNeedsConfirmation": true,
+            "quoteVolume24h": 79227431.74326,
+            "quoteVolume6h": 39518239.72899,
+            "volumeVs30d": 0.8244952561868457,
+            "oi30d": 8.88332599080723
+          },
+          "accumulationBaseRadar": {
+            "active": false,
+            "paperAllowed": false,
+            "paperNeedsConfirmation": true,
+            "quoteVolume24h": 79227431.74326,
+            "quoteVolume6h": 39518239.72899,
+            "volumeVs30d": 0.8244952561868457,
+            "oi30d": 8.88332599080723
+          },
+          "narrativeDiscovery": {
+            "active": false,
+            "paperAllowed": false,
+            "socialMentions": 1427
+          },
+          "socialDexHlConfirm": {
+            "active": true,
+            "paperAllowed": false,
+            "confirmOnly": true,
+            "socialMentions": 1427
+          },
+          "overheatWaitPullback": {
+            "active": false,
+            "paperAllowed": false
+          },
+          "crowdedAvoid": {
+            "active": false,
+            "paperAllowed": false
+          },
+          "seenWaitPullbackWinner": {
+            "active": false,
+            "paperAllowed": false,
+            "publicOnly": true
+          }
+        }
+      },
+      "strategyLayer": {
+        "label": "风控层",
+        "code": "RISK",
+        "nextAction": "移到风控/复盘，不追；只有回调后 OI 不塌才重新评估。",
+        "summary": "发现层有核心痕迹，交易层未确认，当前位置可继续观察。",
+        "gates": [
+          {
+            "id": "tradeable-universe",
+            "label": "交易宇宙",
+            "pass": true,
+            "statusLabel": "通过",
+            "tone": "good",
+            "reason": "已确认 Binance 妖币合约，允许进入后续判断。"
+          },
+          {
+            "id": "early-discovery",
+            "label": "早期痕迹",
+            "pass": true,
+            "statusLabel": "通过",
+            "tone": "good",
+            "reason": "至少命中 DEX、蓄势或合约启动中的一条核心发现线。"
+          },
+          {
+            "id": "current-window",
+            "label": "当前位置",
+            "pass": true,
+            "statusLabel": "通过",
+            "tone": "good",
+            "reason": "价格、OI 和费率还没有进入明显过热/退潮。"
+          },
+          {
+            "id": "timing-confirm",
+            "label": "交易确认",
+            "pass": false,
+            "statusLabel": "未过",
+            "tone": "warn",
+            "reason": "DEX/社媒热度必须有成交或 OI 接力，且不能满格过热。"
+          }
+        ]
+      },
+      "reviewCandidate": {
+        "firstSeenAt": "2026-04-26T15:27:09.596Z",
+        "lastSeenAt": "2026-04-28T06:18:13.980Z",
+        "seenCount": 197,
+        "maxGainPct": 0.43523604826545287,
+        "maxDrawdownPct": -7.616892911010556,
+        "lastGainPct": -5.216717571644045,
+        "lastState": "candidate",
+        "bestLane": "链上预热",
+        "bestStructureCode": "DEX_LEAD",
+        "traits": [
+          "链上活跃",
+          "Dex 反复出现 151 次",
+          "广场反复提及 698 次"
+        ],
+        "baseline": {
+          "time": "2026-04-26T15:27:09.596Z",
+          "price": 2.652,
+          "source": "系统首次入池价（DEX价低可信，仅作线索）"
+        },
+        "sourceBreakdown": {
+          "binanceSquarePosts": 2,
+          "squareSearchPosts": 0,
+          "dexScreenerHits": 0,
+          "dexHistoryRepeat": 1,
+          "dexHistoryScore": 900,
+          "accumulationPool": 0,
+          "accumulationScore": 0,
+          "xSearchPosts": 0,
+          "xSearchAuthors": 0
+        }
+      },
+      "why": "Recent: mentions 0, authors 0, engagement 0.Confirm 118, 24h 3.09%, funding 0.00000, OI5m 0.09%.OKX OI5m -0.37%.CoinAnk liq1h 403,441, long 10,341 / short 393,100.Source: binance+okx-oi+coinank-liq.",
+      "reason": null,
+      "price": 0.0,
+      "botScore": 0.715804
+    }
+  ]
+}

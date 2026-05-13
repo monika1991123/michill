@@ -1,0 +1,1595 @@
+/home/agentuser/workspace/michill-signal-bot/artifacts/daily_evolution_report.json
+{
+  "best_backtest": {
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 12.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "result": {
+      "trades": 0,
+      "win_rate": 0.0,
+      "avg_return": 0.0,
+      "net_return": 0.0,
+      "profit_factor": 0.0,
+      "max_drawdown": 0.0
+    },
+    "objective": 0.0
+  },
+  "paper_candidate_state": null,
+  "paper_metrics": {
+    "trade_count": 0,
+    "win_rate": 0.0,
+    "net_pnl": 0,
+    "avg_pnl": 0.0,
+    "score": 0.0,
+    "loss_count": 0
+  },
+  "promotion_event": {
+    "promoted": false,
+    "reason": "no_paper_candidate"
+  },
+  "rollback": {
+    "rollback": false,
+    "degradation": 0.0
+  },
+  "active_state": {
+    "stage": "promoted",
+    "score": 0.0,
+    "baseline_score": 0.0,
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 12.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "source": "migrated_legacy_active"
+  }
+}
+/home/agentuser/workspace/michill-signal-bot/artifacts/daily_evolution_report.json
+{
+  "best_backtest": {
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 12.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "result": {
+      "trades": 0,
+      "win_rate": 0.0,
+      "avg_return": 0.0,
+      "net_return": 0.0,
+      "profit_factor": 0.0,
+      "max_drawdown": 0.0
+    },
+    "objective": 0.0
+  },
+  "paper_candidate_state": null,
+  "paper_metrics": {
+    "trade_count": 0,
+    "win_rate": 0.0,
+    "net_pnl": 0,
+    "avg_pnl": 0.0,
+    "score": 0.0,
+    "loss_count": 0
+  },
+  "promotion_event": {
+    "promoted": false,
+    "reason": "no_paper_candidate"
+  },
+  "rollback": {
+    "rollback": false,
+    "degradation": 0.0
+  },
+  "active_state": {
+    "stage": "promoted",
+    "score": 0.0,
+    "baseline_score": 0.0,
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 12.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "source": "migrated_legacy_active"
+  }
+}
+/home/agentuser/workspace/michill-signal-bot/artifacts/daily_evolution_report.json
+{
+  "best_backtest": {
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 12.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "result": {
+      "trades": 0,
+      "win_rate": 0.0,
+      "avg_return": 0.0,
+      "net_return": 0.0,
+      "profit_factor": 0.0,
+      "max_drawdown": 0.0
+    },
+    "objective": 0.0
+  },
+  "paper_candidate_state": null,
+  "paper_metrics": {
+    "trade_count": 0,
+    "win_rate": 0.0,
+    "net_pnl": 0,
+    "avg_pnl": 0.0,
+    "score": 0.0,
+    "loss_count": 0
+  },
+  "promotion_event": {
+    "promoted": false,
+    "reason": "no_paper_candidate"
+  },
+  "rollback": {
+    "rollback": false,
+    "degradation": 0.0
+  },
+  "active_state": {
+    "stage": "promoted",
+    "score": 0.0,
+    "baseline_score": 0.0,
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 12.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "source": "migrated_legacy_active"
+  }
+}
+/home/agentuser/workspace/michill-signal-bot/artifacts/daily_evolution_report.json
+{
+  "best_backtest": {
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 12.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "result": {
+      "trades": 0,
+      "win_rate": 0.0,
+      "avg_return": 0.0,
+      "net_return": 0.0,
+      "profit_factor": 0.0,
+      "max_drawdown": 0.0
+    },
+    "objective": 0.0
+  },
+  "paper_candidate_state": null,
+  "paper_metrics": {
+    "trade_count": 0,
+    "win_rate": 0.0,
+    "net_pnl": 0,
+    "avg_pnl": 0.0,
+    "score": 0.0,
+    "loss_count": 0
+  },
+  "promotion_event": {
+    "promoted": false,
+    "reason": "no_paper_candidate"
+  },
+  "rollback": {
+    "rollback": false,
+    "degradation": 0.0
+  },
+  "active_state": {
+    "stage": "promoted",
+    "score": 0.0,
+    "baseline_score": 0.0,
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 12.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "source": "migrated_legacy_active"
+  }
+}
+/home/agentuser/workspace/michill-signal-bot/artifacts/daily_evolution_report.json
+{
+  "best_backtest": {
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 12.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "result": {
+      "trades": 0,
+      "win_rate": 0.0,
+      "avg_return": 0.0,
+      "net_return": 0.0,
+      "profit_factor": 0.0,
+      "max_drawdown": 0.0
+    },
+    "objective": 0.0
+  },
+  "paper_candidate_state": null,
+  "paper_metrics": {
+    "trade_count": 1,
+    "win_rate": 1.0,
+    "net_pnl": 16.725237193541957,
+    "avg_pnl": 16.725237193541957,
+    "score": 2.6725237193541957,
+    "loss_count": 0
+  },
+  "promotion_event": {
+    "promoted": false,
+    "reason": "no_paper_candidate"
+  },
+  "rollback": {
+    "rollback": false,
+    "degradation": 0.0
+  },
+  "active_state": {
+    "stage": "promoted",
+    "score": 0.0,
+    "baseline_score": 0.0,
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 12.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "source": "migrated_legacy_active"
+  }
+}
+/home/agentuser/workspace/michill-signal-bot/artifacts/daily_evolution_report.json
+{
+  "best_backtest": {
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 12.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "result": {
+      "trades": 0,
+      "win_rate": 0.0,
+      "avg_return": 0.0,
+      "net_return": 0.0,
+      "profit_factor": 0.0,
+      "max_drawdown": 0.0
+    },
+    "objective": 0.0
+  },
+  "paper_candidate_state": null,
+  "paper_metrics": {
+    "trade_count": 2,
+    "win_rate": 1.0,
+    "net_pnl": 30.627920071756026,
+    "avg_pnl": 15.313960035878013,
+    "score": 2.531396003587801,
+    "loss_count": 0
+  },
+  "promotion_event": {
+    "promoted": false,
+    "reason": "no_paper_candidate"
+  },
+  "rollback": {
+    "rollback": false,
+    "degradation": 0.0
+  },
+  "active_state": {
+    "stage": "promoted",
+    "score": 0.0,
+    "baseline_score": 0.0,
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 12.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "source": "migrated_legacy_active"
+  }
+}
+/home/agentuser/workspace/michill-signal-bot/artifacts/daily_evolution_report.json
+{
+  "best_backtest": {
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 12.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "result": {
+      "trades": 0,
+      "win_rate": 0.0,
+      "avg_return": 0.0,
+      "net_return": 0.0,
+      "profit_factor": 0.0,
+      "max_drawdown": 0.0
+    },
+    "objective": 0.0
+  },
+  "paper_candidate_state": null,
+  "paper_metrics": {
+    "trade_count": 6,
+    "win_rate": 0.3333333333333333,
+    "net_pnl": -426.09548764685826,
+    "avg_pnl": -71.0159146078097,
+    "score": -6.768258127447638,
+    "loss_count": 4
+  },
+  "promotion_event": {
+    "promoted": false,
+    "reason": "no_paper_candidate"
+  },
+  "rollback": {
+    "rollback": false,
+    "degradation": 0.0
+  },
+  "active_state": {
+    "stage": "promoted",
+    "score": 0.0,
+    "baseline_score": 0.0,
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 12.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "source": "migrated_legacy_active"
+  }
+}
+/home/agentuser/workspace/michill-signal-bot/artifacts/daily_evolution_report.json
+{
+  "best_backtest": {
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 12.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "result": {
+      "trades": 0,
+      "win_rate": 0.0,
+      "avg_return": 0.0,
+      "net_return": 0.0,
+      "profit_factor": 0.0,
+      "max_drawdown": 0.0
+    },
+    "objective": 0.0
+  },
+  "paper_candidate_state": null,
+  "paper_metrics": {
+    "trade_count": 2,
+    "win_rate": 1.0,
+    "net_pnl": 30.627920071756026,
+    "avg_pnl": 15.313960035878013,
+    "score": 2.531396003587801,
+    "loss_count": 0
+  },
+  "promotion_event": {
+    "promoted": false,
+    "reason": "no_paper_candidate"
+  },
+  "rollback": {
+    "rollback": false,
+    "degradation": 0.0
+  },
+  "active_state": {
+    "stage": "promoted",
+    "score": 0.0,
+    "baseline_score": 0.0,
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 12.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "source": "migrated_legacy_active"
+  }
+}
+/home/agentuser/workspace/michill-signal-bot/artifacts/daily_evolution_report.json
+{
+  "best_backtest": {
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 12.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "result": {
+      "trades": 0,
+      "win_rate": 0.0,
+      "avg_return": 0.0,
+      "net_return": 0.0,
+      "profit_factor": 0.0,
+      "max_drawdown": 0.0
+    },
+    "objective": 0.0
+  },
+  "paper_candidate_state": null,
+  "paper_metrics": {
+    "trade_count": 0,
+    "win_rate": 0.0,
+    "net_pnl": 0,
+    "avg_pnl": 0.0,
+    "score": 0.0,
+    "loss_count": 0
+  },
+  "promotion_event": {
+    "promoted": false,
+    "reason": "no_paper_candidate"
+  },
+  "rollback": {
+    "rollback": false,
+    "degradation": 0.0
+  },
+  "active_state": {
+    "stage": "promoted",
+    "score": 0.0,
+    "baseline_score": 0.0,
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 12.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "source": "migrated_legacy_active"
+  }
+}
+/home/agentuser/workspace/michill-signal-bot/artifacts/daily_evolution_report.json
+{
+  "best_backtest": {
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 12.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "result": {
+      "trades": 0,
+      "win_rate": 0.0,
+      "avg_return": 0.0,
+      "net_return": 0.0,
+      "profit_factor": 0.0,
+      "max_drawdown": 0.0
+    },
+    "objective": 0.0
+  },
+  "paper_candidate_state": null,
+  "paper_metrics": {
+    "trade_count": 0,
+    "win_rate": 0.0,
+    "net_pnl": 0,
+    "avg_pnl": 0.0,
+    "score": 0.0,
+    "loss_count": 0
+  },
+  "promotion_event": {
+    "promoted": false,
+    "reason": "no_paper_candidate"
+  },
+  "rollback": {
+    "rollback": false,
+    "degradation": 0.0
+  },
+  "active_state": {
+    "stage": "promoted",
+    "score": 0.0,
+    "baseline_score": 0.0,
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 12.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "source": "migrated_legacy_active"
+  }
+}
+/home/agentuser/workspace/michill-signal-bot/artifacts/daily_evolution_report.json
+{
+  "best_backtest": {
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 12.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "result": {
+      "trades": 0,
+      "win_rate": 0.0,
+      "avg_return": 0.0,
+      "net_return": 0.0,
+      "profit_factor": 0.0,
+      "max_drawdown": 0.0
+    },
+    "objective": 0.0
+  },
+  "paper_candidate_state": null,
+  "paper_metrics": {
+    "trade_count": 0,
+    "win_rate": 0.0,
+    "net_pnl": 0,
+    "avg_pnl": 0.0,
+    "score": 0.0,
+    "loss_count": 0
+  },
+  "promotion_event": {
+    "promoted": false,
+    "reason": "no_paper_candidate"
+  },
+  "rollback": {
+    "rollback": false,
+    "degradation": 0.0
+  },
+  "active_state": {
+    "stage": "promoted",
+    "score": 0.0,
+    "baseline_score": 0.0,
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 12.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "source": "migrated_legacy_active"
+  }
+}
+/home/agentuser/workspace/michill-signal-bot/artifacts/daily_evolution_report.json
+{
+  "best_backtest": {
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 18.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "result": {
+      "trades": 1,
+      "win_rate": 1.0,
+      "avg_return": 8.2967,
+      "net_return": 0.008296700000000101,
+      "profit_factor": 99.0,
+      "max_drawdown": 0.0
+    },
+    "objective": 0.45373351500000003
+  },
+  "paper_candidate_state": {
+    "stage": "paper",
+    "score": 0.45373351500000003,
+    "baseline_score": 0.45373351500000003,
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 18.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "source": "backtest_candidate",
+    "paper_trade_count": 0,
+    "paper_trade_target": 3
+  },
+  "paper_metrics": {
+    "trade_count": 0,
+    "win_rate": 0.0,
+    "net_pnl": 0,
+    "avg_pnl": 0.0,
+    "score": 0.0,
+    "loss_count": 0
+  },
+  "promotion_event": {
+    "promoted": false,
+    "paper_trade_count": 0,
+    "paper_trade_target": 3
+  },
+  "rollback": {
+    "rollback": false,
+    "degradation": 0.0
+  },
+  "active_state": {
+    "stage": "promoted",
+    "score": 0.0,
+    "baseline_score": 0.0,
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 12.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "source": "migrated_legacy_active"
+  }
+}
+/home/agentuser/workspace/michill-signal-bot/artifacts/daily_evolution_report.json
+{
+  "best_backtest": {
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 18.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "result": {
+      "trades": 1,
+      "win_rate": 1.0,
+      "avg_return": 11.0236,
+      "net_return": 0.011023599999999873,
+      "profit_factor": 99.0,
+      "max_drawdown": 0.0
+    },
+    "objective": 0.45496062
+  },
+  "paper_candidate_state": {
+    "stage": "paper",
+    "score": 0.45373351500000003,
+    "baseline_score": 0.45373351500000003,
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 18.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "source": "backtest_candidate",
+    "paper_trade_count": 0,
+    "paper_trade_target": 3
+  },
+  "paper_metrics": {
+    "trade_count": 0,
+    "win_rate": 0.0,
+    "net_pnl": 0,
+    "avg_pnl": 0.0,
+    "score": 0.0,
+    "loss_count": 0
+  },
+  "promotion_event": {
+    "promoted": false,
+    "paper_trade_count": 0,
+    "paper_trade_target": 3
+  },
+  "rollback": {
+    "rollback": false,
+    "degradation": 0.0
+  },
+  "active_state": {
+    "stage": "promoted",
+    "score": 0.0,
+    "baseline_score": 0.0,
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 12.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "source": "migrated_legacy_active"
+  }
+}
+/home/agentuser/workspace/michill-signal-bot/artifacts/daily_evolution_report.json
+{
+  "best_backtest": {
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 0.0001,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 12.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "result": {
+      "trades": 1,
+      "win_rate": 1.0,
+      "avg_return": 3.3026,
+      "net_return": 0.0033026000000000977,
+      "profit_factor": 99.0,
+      "max_drawdown": 0.0
+    },
+    "objective": 0.4514861700000001
+  },
+  "paper_candidate_state": {
+    "stage": "paper",
+    "score": 0.45373351500000003,
+    "baseline_score": 0.45373351500000003,
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 18.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "source": "backtest_candidate",
+    "paper_trade_count": 0,
+    "paper_trade_target": 3
+  },
+  "paper_metrics": {
+    "trade_count": 0,
+    "win_rate": 0.0,
+    "net_pnl": 0,
+    "avg_pnl": 0.0,
+    "score": 0.0,
+    "loss_count": 0
+  },
+  "promotion_event": {
+    "promoted": false,
+    "paper_trade_count": 0,
+    "paper_trade_target": 3
+  },
+  "rollback": {
+    "rollback": false,
+    "degradation": 0.0
+  },
+  "active_state": {
+    "stage": "promoted",
+    "score": 0.0,
+    "baseline_score": 0.0,
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 12.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "source": "migrated_legacy_active"
+  }
+}
+/home/agentuser/workspace/michill-signal-bot/artifacts/daily_evolution_report.json
+{
+  "best_backtest": {
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 18.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "result": {
+      "trades": 3,
+      "win_rate": 0.6666666666666666,
+      "avg_return": 3.7866333333333335,
+      "net_return": 0.011310265270457535,
+      "profit_factor": 2.566666666666667,
+      "max_drawdown": 0.007250999999999955
+    },
+    "objective": 0.27369785270503927
+  },
+  "paper_candidate_state": {
+    "stage": "paper",
+    "score": 0.45373351500000003,
+    "baseline_score": 0.45373351500000003,
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 18.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "source": "backtest_candidate",
+    "paper_trade_count": 0,
+    "paper_trade_target": 3
+  },
+  "paper_metrics": {
+    "trade_count": 1,
+    "win_rate": 1.0,
+    "net_pnl": 13.751265306365275,
+    "avg_pnl": 13.751265306365275,
+    "score": 2.3751265306365275,
+    "loss_count": 0
+  },
+  "promotion_event": {
+    "promoted": false,
+    "paper_trade_count": 0,
+    "paper_trade_target": 3
+  },
+  "rollback": {
+    "rollback": false,
+    "degradation": 0.0
+  },
+  "active_state": {
+    "stage": "promoted",
+    "score": 0.0,
+    "baseline_score": 0.0,
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 1.5,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 12.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "source": "migrated_legacy_active+schema_fix_20260509"
+  }
+}
+/home/agentuser/workspace/michill-signal-bot/artifacts/daily_evolution_report.json
+{
+  "best_backtest": {
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 12.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "result": {
+      "trades": 0,
+      "win_rate": 0.0,
+      "avg_return": 0.0,
+      "net_return": 0.0,
+      "profit_factor": 0.0,
+      "max_drawdown": 0.0
+    },
+    "objective": 0.0
+  },
+  "paper_candidate_state": {
+    "stage": "paper",
+    "score": 0.45373351500000003,
+    "baseline_score": 0.45373351500000003,
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 18.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "source": "backtest_candidate",
+    "paper_trade_count": 0,
+    "paper_trade_target": 3
+  },
+  "paper_metrics": {
+    "trade_count": 10,
+    "win_rate": 0.4,
+    "net_pnl": -37.37915769523473,
+    "avg_pnl": -3.737915769523473,
+    "score": 0.026208423047652696,
+    "loss_count": 6
+  },
+  "promotion_event": {
+    "promoted": false,
+    "paper_trade_count": 0,
+    "paper_trade_target": 3
+  },
+  "rollback": {
+    "rollback": false,
+    "degradation": 0.0
+  },
+  "active_state": {
+    "stage": "promoted",
+    "score": 0.0,
+    "baseline_score": 0.0,
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 1.5,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 12.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "source": "migrated_legacy_active+schema_fix_20260509"
+  }
+}
+/home/agentuser/workspace/michill-signal-bot/artifacts/daily_evolution_report.json
+{
+  "best_backtest": {
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 12.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "result": {
+      "trades": 2,
+      "win_rate": 1.0,
+      "avg_return": 1.5391000000000001,
+      "net_return": 0.0030782829871998274,
+      "profit_factor": 99.0,
+      "max_drawdown": 0.0
+    },
+    "objective": 0.4513852273442399
+  },
+  "paper_candidate_state": {
+    "stage": "paper",
+    "score": 0.45373351500000003,
+    "baseline_score": 0.45373351500000003,
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 18.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "source": "backtest_candidate",
+    "paper_trade_count": 0,
+    "paper_trade_target": 3
+  },
+  "paper_metrics": {
+    "trade_count": 13,
+    "win_rate": 0.46153846153846156,
+    "net_pnl": -13.837198942557936,
+    "avg_pnl": -1.0643999186583029,
+    "score": 0.35509846967263126,
+    "loss_count": 7
+  },
+  "promotion_event": {
+    "promoted": false,
+    "paper_trade_count": 0,
+    "paper_trade_target": 3
+  },
+  "rollback": {
+    "rollback": false,
+    "degradation": 0.0
+  },
+  "active_state": {
+    "stage": "promoted",
+    "score": 0.0,
+    "baseline_score": 0.0,
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 1.5,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 12.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "source": "migrated_legacy_active+schema_fix_20260509"
+  }
+}
+/home/agentuser/workspace/michill-signal-bot/artifacts/daily_evolution_report.json
+{
+  "best_backtest": {
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 18.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "result": {
+      "trades": 2,
+      "win_rate": 1.0,
+      "avg_return": 6.8982,
+      "net_return": 0.013821078410029941,
+      "profit_factor": 99.0,
+      "max_drawdown": 0.0
+    },
+    "objective": 0.4562194852845135
+  },
+  "paper_candidate_state": {
+    "stage": "paper",
+    "score": 0.45373351500000003,
+    "baseline_score": 0.45373351500000003,
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 18.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "source": "backtest_candidate",
+    "paper_trade_count": 0,
+    "paper_trade_target": 3
+  },
+  "paper_metrics": {
+    "trade_count": 11,
+    "win_rate": 0.5454545454545454,
+    "net_pnl": 22.403887696854714,
+    "avg_pnl": 2.0367170633504283,
+    "score": 0.7491262517895882,
+    "loss_count": 5
+  },
+  "promotion_event": {
+    "promoted": false,
+    "paper_trade_count": 0,
+    "paper_trade_target": 3
+  },
+  "rollback": {
+    "rollback": false,
+    "degradation": 0.0
+  },
+  "active_state": {
+    "stage": "promoted",
+    "score": 0.0,
+    "baseline_score": 0.0,
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 0.0001,
+      "min_oi_h1": 1.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 12.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "source": "migrated_legacy_active+schema_fix_20260509"
+  }
+}
+/home/agentuser/workspace/michill-signal-bot/artifacts/daily_evolution_report.json
+{
+  "best_backtest": {
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 0.0001,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 18.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "result": {
+      "trades": 2,
+      "win_rate": 1.0,
+      "avg_return": 9.1297,
+      "net_return": 0.018275801388800004,
+      "profit_factor": 99.0,
+      "max_drawdown": 0.0
+    },
+    "objective": 0.45822411062496
+  },
+  "paper_candidate_state": {
+    "stage": "paper",
+    "score": 0.45373351500000003,
+    "baseline_score": 0.45373351500000003,
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 5e-05,
+      "min_oi_h1": 3.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 18.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "source": "backtest_candidate",
+    "paper_trade_count": 0,
+    "paper_trade_target": 3
+  },
+  "paper_metrics": {
+    "trade_count": 6,
+    "win_rate": 0.6666666666666666,
+    "net_pnl": 39.41318045901311,
+    "avg_pnl": 6.568863409835519,
+    "score": 1.3235530076502187,
+    "loss_count": 2
+  },
+  "promotion_event": {
+    "promoted": false,
+    "paper_trade_count": 0,
+    "paper_trade_target": 3
+  },
+  "rollback": {
+    "rollback": false,
+    "degradation": 0.0
+  },
+  "active_state": {
+    "stage": "promoted",
+    "score": 0.0,
+    "baseline_score": 0.0,
+    "params": {
+      "threshold_score": 65.0,
+      "min_funding": -0.00025,
+      "max_funding": 0.0001,
+      "min_oi_h1": 1.0,
+      "min_oi_24": 0.0,
+      "max_oi_24": 45.0,
+      "min_price_24h": -8.0,
+      "max_price_24h": 12.0,
+      "w_lane": 0.28,
+      "w_oi1h": 0.18,
+      "w_oi24h": 0.14,
+      "w_heat": 0.14,
+      "w_mentions": 0.1,
+      "w_authors": 0.06,
+      "w_price": 0.06,
+      "w_funding": 0.04
+    },
+    "source": "migrated_legacy_active+schema_fix_20260509"
+  }
+}

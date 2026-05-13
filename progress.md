@@ -1,0 +1,48 @@
+# Progress
+
+- Initialized project skeleton and discovered michill.ai public endpoints.
+- Built paper-trading prototype with candidate selection, ledger, backtest proxy, evolution artifacts.
+- Added 5-minute monitor runner with exit engine, cooldowns, report outputs, and state migration.
+- Began Telegram integration audit; confirmed no prior notify implementation existed.
+- Added Telegram config loading via .env, notification sender, and runner push path.
+- RED/GREEN verification: `pytest -q tests/test_notify.py` -> 2 passed.
+- Full regression verification: `pytest -q` -> 15 passed.
+- Real tick verification: `python run_monitor.py --once` sent Telegram message successfully to chat_id 6806013278 and produced message_id 426.
+- Background monitor process started with session_id proc_78429957501c.
+- New request: upgrade Telegram push to detailed all-Chinese format with buy/sell logic, take-profit, stop-loss, and position details.
+- RED verification: `pytest -q tests/test_telegram_message.py` initially failed with ImportError because `build_telegram_message` did not exist.
+- GREEN verification: implemented detailed Chinese Telegram formatter and reran `pytest -q tests/test_telegram_message.py` -> 2 passed.
+- Full regression verification after formatter change: `pytest -q` -> 17 passed.
+- Real Telegram verification after formatter change: `python run_monitor.py --once` sent detailed Chinese message successfully and produced message_id 428.
+- Restarted background monitor to load new formatter.
+- New request: add score breakdown, pnl percentage, and event-tier pushes.
+- RED verification: `pytest -q tests/test_event_push.py` initially failed with ImportError because `format_entry_notification` did not exist.
+- GREEN verification: implemented score breakdown, exit pnl/pct formatting, and event message sections; `pytest -q tests/test_event_push.py` -> 3 passed.
+- Full regression verification after event-push change: `pytest -q` -> 20 passed.
+- Real Telegram verification after event-push change: `python run_monitor.py --once` sent updated summary message successfully and produced message_id 430.
+- Restarted background monitor again; previous session_id=proc_49157a93f662 was killed.
+- New request: add true factor scoring, unrealized pnl display, noise reduction heartbeat, and daily risk gate.
+- RED verification: `pytest -q tests/test_risk_and_noise.py` initially failed with ImportError because `apply_daily_loss_limit` did not exist.
+- GREEN verification: implemented daily risk gate, snapshot noise filter, enriched open-position pnl fields, and factor-based score breakdown; `pytest -q tests/test_risk_and_noise.py` -> 3 passed.
+- Full regression verification after risk/noise change: `pytest -q` -> 23 passed.
+- Real Telegram verification after risk/noise change: first `--once` produced message_id 432 with unrealized pnl fields and risk_guard blocked=false.
+- Second immediate `--once` used persisted last_summary_state and returned heartbeat_mode=true, verifying no-change heartbeat path.
+- New request: shift focus to low-token programmatic self-evolution.
+- RED verification: `pytest -q tests/test_evolution_runtime.py` initially failed because `michill_bot.evolution_runtime` did not exist.
+- GREEN verification: added `michill_bot/evolution_runtime.py` with paper metrics, promote, rollback, jsonl helpers; added `daily_evolution.py` autonomous evaluation loop.
+- Full regression verification after self-evolution module: `pytest -q tests/test_evolution_runtime.py && pytest -q` -> 26 passed.
+- First real run of `daily_evolution.py` failed because `state/active_strategy.json` was missing; patched bootstrap to persist current state when absent.
+- Second real run succeeded and wrote `/home/agentuser/workspace/michill-signal-bot/artifacts/daily_evolution_report.json` plus `/home/agentuser/workspace/michill-signal-bot/state/active_strategy.json`.
+- New request: bridge execution layer to evolution layer with trade journal auto-write, active strategy auto-load, and candidate->paper->promote lifecycle.
+- RED verification: `pytest -q tests/test_execution_evolution_bridge.py` -> 3 failed, proving runner lacked journal persistence, strategy_state output, and paper promotion behavior.
+- GREEN verification: extended `michill_bot/evolution_runtime.py` with strategy state loading/defaults, params conversion, paper-promotion transition, and journal row builders.
+- GREEN verification: patched `michill_bot/runner.py` to load `active_strategy.json` or `paper_candidate_strategy.json`, drive candidate selection from loaded params, persist entry/exit rows into `state/trade_journal.jsonl`, and expose `strategy_state` plus `promotion_event` in runtime/report payload.
+- Full regression verification after execution/evolution bridge: `pytest -q tests/test_execution_evolution_bridge.py && pytest -q` -> 29 passed.
+- Near-real verification: `python run_monitor.py --once` -> Telegram send succeeded with message_id 437 and latest report JSON now includes `strategy_state.stage=promoted` plus `promotion_event.promoted=false`.
+- Note: the near-real tick produced no new entries/exits, so `/home/agentuser/workspace/michill-signal-bot/state/trade_journal.jsonl` was not created on that specific run; journal creation is event-driven and already verified by failing-then-passing tests.
+- New request: convert daily_evolution into strict backtest -> paper_candidate -> promoted three-stage flow.
+- RED verification: `pytest -q tests/test_daily_evolution_stages.py` initially failed, proving daily_evolution still direct-promoted and rollbacked too aggressively on zero paper samples.
+- GREEN verification: rewrote `daily_evolution.py` to create/refresh `paper_candidate_strategy.json`, preserve active strategy until paper threshold is satisfied, and only promote through `promote_paper_candidate_if_ready(..., entry_count=0)` when paper trade count already meets target.
+- GREEN verification: rollback now requires both `stage=promoted` and non-zero paper trade_count, preventing immediate false rollback on empty journals.
+- Full regression verification after daily evolution stage machine: `pytest -q tests/test_daily_evolution_stages.py && pytest -q` -> 32 passed.
+- Near-real verification: `python daily_evolution.py /home/agentuser/workspace/michill-signal-bot` succeeded and wrote report showing `promotion_event.reason=no_paper_candidate`, `paper_candidate_state=null`, `rollback=false`, matching current zero-signal sample state.
